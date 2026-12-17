@@ -3,7 +3,7 @@
 
 package:
   name: r-wiesbaden
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 37e8882a143445b5d0d1629481c21108e0b1a1fd2d36e4731b79f6aca7bbaa4e
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
